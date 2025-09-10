@@ -1,0 +1,7 @@
+{
+  "name": "appp_mobile",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
